@@ -1,0 +1,7 @@
+/mnt/hgfs/LVGL/lv_port_linux_freeType/build/CMakeFiles/lv_drivers.dir
+/mnt/hgfs/LVGL/lv_port_linux_freeType/build/CMakeFiles/edit_cache.dir
+/mnt/hgfs/LVGL/lv_port_linux_freeType/build/CMakeFiles/rebuild_cache.dir
+/mnt/hgfs/LVGL/lv_port_linux_freeType/build/CMakeFiles/list_install_components.dir
+/mnt/hgfs/LVGL/lv_port_linux_freeType/build/CMakeFiles/install.dir
+/mnt/hgfs/LVGL/lv_port_linux_freeType/build/CMakeFiles/install/local.dir
+/mnt/hgfs/LVGL/lv_port_linux_freeType/build/CMakeFiles/install/strip.dir
